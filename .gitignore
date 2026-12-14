@@ -1,0 +1,6 @@
+client_secret*.json
+*.token
+token.json
+appsettings.*.json
+bin/
+obj/
